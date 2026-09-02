@@ -27,12 +27,18 @@ $gradient-light-blue: linear-gradient(
 }
 @media (max-width: 1440px) {
   .nav {
-    justify-content: space-around;
+    justify-content: space-between;
     background: transparent;
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1100px) {
+  .nav {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 1094px) {
   .nav {
     display: none;
   }

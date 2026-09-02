@@ -262,7 +262,7 @@ h4,
   }
   .hero_photo {
     left: 20%;
-    height: 80%;
+    height: 55%;
     transform: translateX(-50%);
     width: clamp(280px, 60vw, 560px);
     bottom: 0;
@@ -368,7 +368,7 @@ h4,
   }
 }
 
-@media (max-width: 1018px) {
+@media (max-width: 1090px) {
   .hero-bottom {
     position: absolute;
     left: 70%;
@@ -452,7 +452,7 @@ h4,
     }
     .hero-name {
       color: #eaf0ff;
-      font-size: 30px;
+      font-size: 30px !important;
     }
     .hero-title {
       font-size: 55px;
@@ -501,7 +501,7 @@ h4,
     }
     .hero-name {
       color: #eaf0ff;
-      font-size: 24px;
+      font-size: 22px !important;
     }
     .hero-title {
       font-size: 50px;
