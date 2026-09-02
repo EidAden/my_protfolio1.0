@@ -55,7 +55,6 @@ $bg-bottom: #eaf0ff;
   word-break: break-word;
 }
 
-/* HAUPTÜBERSCHRIFT */
 .privacy h1 {
   margin: 0 0 40px;
   font-family: 'Baloo 2', cursive;
@@ -79,7 +78,6 @@ $bg-bottom: #eaf0ff;
   background: linear-gradient(90deg, $primary 0%, $primary-light 100%);
 }
 
-/* ABSCHNITTSÜBERSCHRIFT */
 .privacy h2 {
   margin: 48px 0 14px;
   padding-left: 18px;
@@ -104,7 +102,6 @@ $bg-bottom: #eaf0ff;
   box-shadow: 0 0 14px rgba(89, 136, 255, 0.22);
 }
 
-/* UNTERÜBERSCHRIFT */
 .privacy h3 {
   margin: 24px 0 8px;
   font-size: clamp(1.05rem, 2vw, 1.18rem);
@@ -112,7 +109,6 @@ $bg-bottom: #eaf0ff;
   color: $text;
 }
 
-/* TEXT */
 .privacy p,
 .privacy li {
   font-size: clamp(1rem, 1.8vw, 1.08rem);
@@ -123,7 +119,6 @@ $bg-bottom: #eaf0ff;
   margin: 0 0 16px;
 }
 
-/* LISTEN */
 .privacy ul {
   margin: 0 0 18px;
   padding-left: 24px;
@@ -137,13 +132,11 @@ $bg-bottom: #eaf0ff;
   color: $primary;
 }
 
-/* BESSERE TRENNUNG ZWISCHEN BLÖCKEN */
 .privacy p + h2,
 .privacy ul + h2 {
   margin-top: 58px;
 }
 
-/* LEICHTER FOKUS AUF HOVER FÜR DESKTOP */
 @media (hover: hover) {
   .privacy h2 {
     transition: transform 0.2s ease;
@@ -154,7 +147,6 @@ $bg-bottom: #eaf0ff;
   }
 }
 
-/* TABLET */
 @media (max-width: 900px) {
   .privacy {
     padding: 120px 22px 80px;
@@ -220,7 +212,6 @@ $bg-bottom: #eaf0ff;
   }
 }
 
-/* KLEINE DISPLAYS */
 @media (max-width: 400px) {
   .privacy {
     padding: 132px 14px 50px;
