@@ -13,7 +13,6 @@ $gradient-light-blue: linear-gradient(
 .imprint {
   position: relative;
   width: 100%;
-  max-width: 1440px;
   min-height: 100vh;
   margin: 0 auto;
   padding: 140px 24px 100px;
@@ -52,12 +51,14 @@ $gradient-light-blue: linear-gradient(
 .imprint__container {
   position: relative;
   z-index: 1;
-  width: 100%;
-  max-width: 920px;
   font-family: 'Montserrat', sans-serif;
   color: $text;
   line-height: 1.8;
   word-break: break-word;
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  justify-content: center;
 }
 
 .imprint__title {

@@ -76,9 +76,18 @@ $shadow-btn: 5px 5px 15px rgba(0, 0, 0, 0.15);
   grid-template-columns: minmax(280px, 606px) minmax(280px, 571px);
   justify-content: center;
   align-items: start;
+  margin-inline: auto;
+
   gap: 40px;
   padding-top: 40px;
 }
+
+@media (min-width: 1441px) {
+  .about__ellipse--big {
+    display: none;
+  }
+}
+
 @media (max-width: 1440px) {
   .about__ellipse--small {
     right: -40px;
@@ -358,7 +367,7 @@ a {
 
 @media (max-width: 1025px) {
   .about__card {
-    grid-template-columns: fr;
+    grid-template-columns: 1fr;
     gap: 36px;
   }
   .about__subtitle {

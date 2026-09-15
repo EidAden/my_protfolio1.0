@@ -3,6 +3,10 @@
   inset: 0;
   z-index: 1;
   pointer-events: none;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow: hidden;
 }
 
 .ellipse12,
@@ -16,11 +20,15 @@
 }
 
 .ellipse12 {
-  top: 42px;
+  position: absolute;
+  top: 120px;
   left: 61%;
-  transform: translateX(-50%);
 
   .ell_img12 {
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #5988ff 0%, #0047ff 100%);
+    transform: translateY(-58%);
     width: 130px;
     height: 130px;
   }
@@ -28,11 +36,15 @@
 
 .ellipse13 {
   left: 262px;
-  bottom: 30px;
+  bottom: 50px;
 
   .ell_img13 {
-    width: 180px;
-    height: 180px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #5988ff 0%, #0047ff 100%);
+    transform: translateY(-58%);
+    width: 200px;
+    height: 200px;
     object-fit: cover;
   }
 }
@@ -75,6 +87,19 @@
 
     .icon-hover {
       opacity: 1;
+    }
+  }
+}
+
+@media (min-width: 1640px) {
+  .ellipse13 {
+    left: 262px;
+    bottom: 30px;
+
+    .ell_img13 {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
     }
   }
 }
