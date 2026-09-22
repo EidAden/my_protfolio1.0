@@ -109,7 +109,7 @@ $color-mobile-menu-background: #e9ebf5;
     @include nav-link;
 
     font-size: 23px;
-    font-weight: 600;
+    font-weight: 400;
   }
 }
 
@@ -131,7 +131,7 @@ $color-mobile-menu-background: #e9ebf5;
     @include nav-link;
 
     font-size: 23px;
-    font-weight: 600;
+    font-weight: 400;
     opacity: 0.6;
 
     &.active {
