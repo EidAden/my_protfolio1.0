@@ -7,4 +7,6 @@ import { TranslocoPipe } from '@jsverse/transloco';
   templateUrl: './skills.html',
   styleUrl: './skills.scss',
 })
-export class Skills {}
+export class Skills {
+  isMindsetOpen = false;
+}

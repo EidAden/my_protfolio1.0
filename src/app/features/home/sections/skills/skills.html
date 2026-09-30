@@ -53,10 +53,20 @@
         <span>Scrum</span>
       </div>
 
-      <div class="skill">
-        <img src="images/skills/grow.png" alt="Growth mindset" />
+      <button
+        type="button"
+        class="skill-minset"
+        [class.is-open]="isMindsetOpen"
+        [attr.aria-expanded]="isMindsetOpen"
+        (click)="isMindsetOpen = !isMindsetOpen"
+        (blur)="isMindsetOpen = false"
+      >
+        <img src="images/skills/hover-icon.png" alt="" class="mindset-hover" />
+
+        <img src="images/skills/grow.png" alt="" class="mindset-default" />
+
         <span>Growth<br />mindset</span>
-      </div>
+      </button>
     </div>
   </div>
 </div>

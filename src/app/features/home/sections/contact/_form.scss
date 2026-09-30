@@ -1,13 +1,13 @@
 @use './variables' as *;
 @use './mixins' as *;
 
-.contact-section {
+/* .contact-section {
   position: relative;
   width: 100%;
   padding: 56px 0 72px;
   overflow: hidden;
   background: linear-gradient(to bottom, $bg-top, $bg-bottom);
-}
+} */
 
 .contact-inner {
   position: relative;
@@ -211,14 +211,15 @@
   input:checked + label::after {
     content: '✔';
     position: absolute;
-    top: 0;
+    top: 4px;
+    bottom: 2px;
     left: 4px;
 
     color: $color-white;
     font-family: $font-baloo;
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 700;
-    line-height: 22px;
+    line-height: 20px;
   }
 
   a {
