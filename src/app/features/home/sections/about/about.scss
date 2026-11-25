@@ -238,6 +238,19 @@ a {
     animation: none;
   }
 }
+.about__ellipse--small_screen {
+  display: block;
+  position: absolute;
+  z-index: 1200;
+  bottom: -180px;
+  left: 25%;
+  width: 150px;
+  height: 150px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5988ff 0%, #0047ff 100%);
+  transform: translateY(-58%);
+}
 
 @keyframes colorChange {
   0% {
