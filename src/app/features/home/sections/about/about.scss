@@ -67,6 +67,19 @@ $shadow-btn: 5px 5px 15px rgba(0, 0, 0, 0.15);
   background: linear-gradient(135deg, #5988ff 0%, #0047ff 100%);
   transform: translateY(-50%);
 }
+.about__ellipse--middle_small {
+  top: 50px;
+  position: absolute;
+  bottom: 20px;
+  left: 450px;
+  top: -10px;
+  width: 200px;
+  height: 200px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5988ff 0%, #0047ff 100%);
+  transform: translateY(-50%);
+}
 
 .about__card {
   max-width: 1440px;
@@ -83,7 +96,7 @@ $shadow-btn: 5px 5px 15px rgba(0, 0, 0, 0.15);
 }
 
 @media (min-width: 1441px) {
-  .about__ellipse--big {
+  .about__ellipse--middle_small {
     display: none;
   }
 }
@@ -411,6 +424,10 @@ a {
     width: 100%;
     align-self: center;
   }
+  .about__ellipse--middle_small {
+    top: -0px;
+    left: 280px;
+  }
 }
 
 @media (max-width: 750px) {
@@ -420,6 +437,12 @@ a {
   }
   .about__ellipse--big {
     top: -50px;
+  }
+  .about__ellipse--middle_small {
+    top: -0px;
+    left: 150px;
+    width: 100px;
+    height: 100px;
   }
 }
 
