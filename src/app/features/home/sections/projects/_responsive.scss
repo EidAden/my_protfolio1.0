@@ -94,13 +94,13 @@
     }
 
     .blob--pollo-right {
-      top: 45%;
+      top: 65%;
       width: 300px;
     }
 
     .blob--join-left,
     .blob--bubble-left {
-      top: 20%;
+      top: 30%;
       left: -80px;
       width: auto;
       height: 200px;
@@ -164,9 +164,13 @@
     .project__header_title {
       font-size: clamp(40px, 8vw, 94px);
     }
+    .blob--join-left {
+      top: 35%;
+      height: 200px;
+    }
 
     .blob--pollo-right {
-      top: 48%;
+      top: 65%;
       width: 200px;
       height: 200px;
     }
@@ -178,14 +182,13 @@
     }
 
     .blob--pollo-right {
-      top: 48%;
+      top: 65%;
       width: 200px;
-      height: 150px;
+      height: 200px;
     }
 
-    .blob--join-left,
-    .blob--bubble-left {
-      top: 22%;
+    .blob--join-left {
+      top: 35%;
       height: 150px;
     }
   }
@@ -198,9 +201,9 @@
 
   @media (max-width: 280px) {
     .blob--pollo-right {
-      top: 48%;
+      top: 65%;
       width: 180px;
-      height: 170px;
+      height: 180px;
     }
   }
 

@@ -108,7 +108,7 @@ a {
 
 .blob--join-left {
   left: 0;
-  top: 460px;
+  top: 40%;
   width: 300px;
   aspect-ratio: 1;
   border-radius: 50%;
@@ -133,7 +133,7 @@ a {
 
 .blob--pollo-right {
   position: absolute;
-  top: 40%;
+  top: 65%;
   width: 360px;
   aspect-ratio: 1;
   border-radius: 50%;
@@ -152,8 +152,6 @@ a {
   background: linear-gradient(135deg, #5988ff 0%, #0047ff 100%);
   transform: translateY(-50%);
 }
-
-// Projects layout
 
 .project {
   @include mix.project-layout($justify: flex-end, $padding: 25px 20px);

@@ -267,11 +267,6 @@ $font-montserrat: 'Montserrat', sans-serif;
   }
 }
 
-/* =========================================
-   01. DESKTOP UND GROSSE TABLETS
-   1024px bis 1440px
-========================================= */
-
 @media (1024px <= width <= 1440px) {
   .hero_ellipse_full,
   .hero_ellipse_mobile {
@@ -439,7 +434,7 @@ $font-montserrat: 'Montserrat', sans-serif;
   }
 
   .hero-name {
-    font-size: clamp(38px, 5.5vw, 54px);
+    font-size: 34px;
     line-height: 1.1;
   }
 
@@ -567,7 +562,7 @@ $font-montserrat: 'Montserrat', sans-serif;
   }
 
   .hero-name {
-    font-size: clamp(24px, 8.5vw, 36px);
+    font-size: clamp(24px, 8.5vw, 28px);
   }
 
   .hero-title {

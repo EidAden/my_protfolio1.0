@@ -105,8 +105,8 @@ body {
   padding: 0;
   background: $color-white;
   color: $color-primary;
-  overflow-x: hidden;
-  overflow-y: auto;
+  /*   overflow-x: hidden;
+  overflow-y: auto; */
 }
 
 html,
@@ -118,11 +118,11 @@ body {
   background: $color-white;
 }
 
-body {
+/* body {
   color: $color_primary;
   overflow-x: hidden;
   overflow-y: auto;
-}
+ */
 
 app-root {
   display: block;
