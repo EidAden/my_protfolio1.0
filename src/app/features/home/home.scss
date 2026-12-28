@@ -8,7 +8,6 @@ $bg-light-gradient: linear-gradient(179.99deg, #ffffff 12.89%, #eaf0ff 91.39%);
 
 body {
   background: $bc_color-white;
-  height: 100vh;
 }
 
 .main-container {
@@ -25,7 +24,6 @@ body {
   position: relative;
   color: $color_secondary;
   background-color: $bc_color-white;
-  overflow: hidden;
 }
 
 .header {

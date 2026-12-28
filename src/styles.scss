@@ -1,22 +1,53 @@
-@use '@angular/material' as mat;
+/* @use '@angular/material' as mat;
 
 html {
   scroll-behavior: smooth;
-} /* baloo-2-regular - latin */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: $color-white;
+}
+
+body {
+  color: $color-primary;
+}
+
+app-root {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
 @font-face {
   font-display: swap;
   font-family: 'Baloo 2';
   font-style: normal;
   font-weight: 400;
   src: url('/fonts/bahloo/baloo-2-v23-latin-regular.woff2') format('woff2');
-} /* baloo-2-700 - latin */
+} 
 @font-face {
   font-display: swap;
   font-family: 'Baloo 2';
   font-style: normal;
   font-weight: 700;
   src: url('/fonts/bahloo/baloo-2-v23-latin-700.woff2') format('woff2');
-} /* baloo-2-800 - latin */
+} 
 @font-face {
   font-display: swap;
   font-family: 'Baloo 2';
@@ -96,17 +127,16 @@ $gradient-light-blue: linear-gradient(
   179.99deg,
   $color-white 12.89%,
   $color-hero-light-blue 91.39%
-);
+); */
 
-body {
+/* body {
   width: 100%;
   min-height: 100%;
   margin: 0;
   padding: 0;
   background: $color-white;
   color: $color-primary;
-  /*   overflow-x: hidden;
-  overflow-y: auto; */
+ 
 }
 
 html,
@@ -118,14 +148,145 @@ body {
   background: $color-white;
 }
 
-/* body {
-  color: $color_primary;
-  overflow-x: hidden;
-  overflow-y: auto;
- */
+
 
 app-root {
   display: block;
   width: 100%;
   min-height: 100vh;
+}
+ */
+
+@use '@angular/material' as mat;
+
+$font-Poppins: 'Poppins', sans-serif;
+$font-Bahloo: 'Baloo 2';
+$font-Montserrat: 'Montserrat', sans-serif;
+$color-primary: #5988ff;
+$color-white: #ffffff;
+$color-black: #000000;
+$color-hero-light-blue: #eaf0ff;
+$gradient-light-blue: linear-gradient(
+  179.99deg,
+  $color-white 12.89%,
+  $color-hero-light-blue 91.39%
+);
+
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/bahloo/baloo-2-v23-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/bahloo/baloo-2-v23-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/bahloo/baloo-2-v23-latin-800.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/Montserrat/montserrat-v31-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/Montserrat/montserrat-v31-latin-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/Montserrat/montserrat-v31-latin-500italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/Montserrat/montserrat-v31-latin-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/Montserrat/montserrat-v31-latin-600italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/poppins-v24-latin-regular.woff2') format('woff2');
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: $color-white;
+}
+
+body {
+  color: $color-primary;
+}
+
+app-root {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: $color-hero-light-blue;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, $color-primary 0%, #3f73ff 100%);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #477cff 0%, #2f66ff 100%);
 }

@@ -16,8 +16,8 @@ export class Contact {
 
   borderlight = '2px solid #BBBBBB';
 
-  contactForm = this.fb.group({
-    name: ['', [Validators.required, Validators.minLength(3)]],
+  /* contactForm = this.fb.group({
+    name: ['', [Validators.required, Validators.minLength(3), Validators.pattern(/\p{L}/u)]],
 
     email: [
       '',
@@ -29,6 +29,23 @@ export class Contact {
     ],
 
     message: ['', [Validators.required, Validators.minLength(10)]],
+    privacy: [false, Validators.requiredTrue],
+  }); */
+
+  contactForm = this.fb.group({
+    name: ['', [Validators.required, Validators.minLength(3), Validators.pattern(/\p{L}/u)]],
+
+    email: [
+      '',
+      [
+        Validators.required,
+        Validators.email,
+        Validators.pattern(/^(?=[^@]*[a-z])[^\s@]+@[^\s@]+\.(com|de|net|org|io|dev|eu|uk)$/i),
+      ],
+    ],
+
+    message: ['', [Validators.required, Validators.minLength(10), Validators.pattern(/\p{L}/u)]],
+
     privacy: [false, Validators.requiredTrue],
   });
 
@@ -58,16 +75,13 @@ export class Contact {
         },
         responseType: 'text',
       })
+
       .subscribe({
-        next: (response) => {
-          console.log('Mail sent:', response);
+        next: () => {
           this.resetForm();
         },
         error: (error) => {
           console.error('Error sending mail:', error);
-        },
-        complete: () => {
-          console.info('Send post complete');
         },
       });
   }
