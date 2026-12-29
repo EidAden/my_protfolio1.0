@@ -42,6 +42,11 @@ $gradient-light-blue: linear-gradient(
   }
 }
 
+@media (max-width: 1294px) {
+  .inner_content {
+    justify-content: space-between;
+  }
+}
 @media (max-width: 1094px) {
   .nav {
     display: none;
